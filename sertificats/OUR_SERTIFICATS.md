@@ -32,6 +32,8 @@
 
 ![Backend_Python.jpg](./Backend_Python-1.jpg)
 
+![Единый цифровой экзамен](./Action_cert_andrzej.jpg)
+
 ![1С Профессионал по платформе](./platform_professional_1c.jpg)
 
 ![1С Профессионал по продажам](./seller_proffesional_1c.jpg)
