@@ -78,6 +78,8 @@
 
 ![netology_karaoka](./certificate-test-karaoka.jpg)
 
+![Odin_karaoka](./cert1c-karaoka.jpeg)
+
 ![netology_andy](./cert_Semenihin_test.jpg)
 
 ![Удостоверение_АртемСкоробогатый](./Artem_prompt_ingineering.jpeg)
