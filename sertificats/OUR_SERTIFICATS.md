@@ -82,6 +82,8 @@
 
 ![netology_andy](./cert_Semenihin_test.jpg)
 
+![rtk_andy](./cert_andy_IS.jpg)
+
 ![Удостоверение_АртемСкоробогатый](./Artem_prompt_ingineering.jpeg)
 
 ![Ed_diplom](./Ed_diplom.jpg)
