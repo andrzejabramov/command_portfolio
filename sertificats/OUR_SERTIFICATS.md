@@ -80,6 +80,8 @@
 
 ![Odin_karaoka](./cert1c-karaoka.jpeg)
 
+![Odin_karaoka_ai4business](./karaoka_odin.jpg)
+
 ![netology_andy](./cert_Semenihin_test.jpg)
 
 ![rtk_andy](./cert_andy_IS.jpg)
